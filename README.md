@@ -1,1 +1,1 @@
-# CatGame
+# ManyMiniDemos
