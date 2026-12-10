@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 2cda990e2423bbf4892e6590ba056729
   - enabled: 1
+    path: Assets/Scenes/EntryPoint.unity
+    guid: ee6ff5a64dc153041a0f203268f072e2
+  - enabled: 0
     path: Assets/Scenes/MainMenu.unity
     guid: 4cfe90ade96412347a5508cf4070c327
   - enabled: 1
@@ -17,9 +20,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Flycatcher/Flycatcher.unity
     guid: c8a386b8d5de57448b5f35c130286898
-  - enabled: 1
-    path: Assets/Scenes/EntryPoint.unity
-    guid: ee6ff5a64dc153041a0f203268f072e2
   - enabled: 1
     path: Assets/Scenes/DialogueSystem.unity
     guid: 968a03c89ca574c4b9e3c230110cad51
