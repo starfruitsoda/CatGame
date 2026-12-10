@@ -1,0 +1,8 @@
+[w]yoooo[w] this is dev!! 
+so exited this [w]works[w] 
+this will make [s]dialogue[s] making a little bit better
+tho i [w]honestly prefer that we could[w] just drag it into the inspector. 
+i will try to fix that later maybe. 
+this is [s]shaping[s] up to actually be usable and [s]yayyy[s]
+might add an [s]options menu[s] and some file parsing later on. 
+its still [s]super[s] barebones but hey i think its a good start  
